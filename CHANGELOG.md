@@ -1,3 +1,8 @@
+# 0.6.1
+
+- Update to CLAP version 1.2.11.
+- Add embedded-hardware draft extension.
+
 # 0.6.0
 
 - Update to CLAP version 1.2.10.
