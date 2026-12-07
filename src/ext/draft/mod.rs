@@ -1,6 +1,7 @@
 pub mod background_activation;
 pub mod background_progress;
 pub mod background_state_context;
+pub mod embedded_hardware;
 pub mod extensible_audio_ports;
 pub mod flush_events;
 pub mod gain_adjustment_metering;
